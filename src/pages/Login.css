@@ -37,6 +37,13 @@
   cursor: pointer;
 }
 
+.login-info {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
 @media (max-width: 400px) {
   .login-box {
     width: 90%;

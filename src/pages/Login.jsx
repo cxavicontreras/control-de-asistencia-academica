@@ -8,7 +8,6 @@ function Login() {
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
 
-  // ✅ VA AQUÍ (dentro del componente)
   useEffect(() => {
     const user = getUser();
     if (user) {
@@ -33,27 +32,34 @@ function Login() {
 
   return (
     <div className="login-container fade-in">
-    <div className="login-container">
-      <form onSubmit={handleSubmit} className="login-box">
-        <h2>Login</h2>
+      <div className="login-container">
+        <form onSubmit={handleSubmit} className="login-box">
+          <h2>Login</h2>
 
-        <input
-          type="text"
-          placeholder="Usuario"
-          value={username}
-          onChange={(e) => setUsername(e.target.value)}
-        />
+          {/* 🔥 NUEVO: instrucciones */}
+          <p className="login-info">
+            Esta es una demo. Podés ingresar cualquier usuario y contraseña.
+            <br />
+            Los datos se guardan en tu navegador.
+          </p>
 
-        <input
-          type="password"
-          placeholder="Contraseña"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-        />
+          <input
+            type="text"
+            placeholder="Ej: admin"
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+          />
 
-        <button type="submit">Ingresar</button>
-      </form>
-    </div>
+          <input
+            type="password"
+            placeholder="Ej: 1234"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+
+          <button type="submit">Ingresar</button>
+        </form>
+      </div>
     </div>
   );
 }
