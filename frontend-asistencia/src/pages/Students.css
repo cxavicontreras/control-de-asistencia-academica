@@ -1,0 +1,136 @@
+.students {
+  min-height: 100vh;
+  background: #121212;
+  color: white;
+  padding: 40px;
+}
+
+.students h1 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+
+.form {
+  margin-bottom: 30px;
+}
+
+.form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #2c2c3e;
+  color: white;
+}
+
+.form input::placeholder {
+  color: #aaa;
+}
+
+.form input {
+  transition: all 0.2s ease;
+}
+
+.form input:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgba(76, 175, 239, 0.5);
+}
+
+.form button {
+  padding: 10px 15px;
+  background: #4cafef;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: #2c2c3e;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  animation: fadeIn 0.3s ease;
+}
+
+.actions button {
+  margin-left: 10px;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px; /* más moderno */
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+/* EDITAR (amarillo más limpio) */
+.actions button:first-child {
+  background: linear-gradient(135deg, #facc15, #eab308);
+  color: #1f2937;
+}
+
+/* ELIMINAR (rojo más fuerte) */
+.actions button:last-child {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: white;
+}
+
+/* HOVER con movimiento */
+.actions button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* CLICK */
+.actions button:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+  .students {
+    padding: 20px;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form input {
+    width: 100%;
+    margin: 0;
+  }
+
+  .form button {
+    width: 100%;
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actions {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .actions button {
+    flex: 1;
+  }
+}

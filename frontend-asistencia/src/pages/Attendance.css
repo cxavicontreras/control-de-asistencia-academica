@@ -1,0 +1,84 @@
+.attendance {
+  min-height: 100vh;
+  background: #121212;
+  color: white;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header button {
+  padding: 8px 12px;
+  background: #4cafef;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+.controls input {
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: #2c2c3e;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  animation: fadeIn 0.3s ease;
+}
+
+button.present,
+button.absent {
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+/* PRESENTE */
+button.present {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+/* AUSENTE */
+button.absent {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: white;
+}
+
+/* HOVER */
+button.present:hover,
+button.absent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* CLICK */
+button.present:active,
+button.absent:active {
+  transform: scale(0.95);
+}
