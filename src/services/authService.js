@@ -1,9 +1,13 @@
 export const login = (username, password) => {
-  if (username === "admin" && password === "1234") {
-    localStorage.setItem("user", JSON.stringify({ username }));
-    return true;
+  // Validación básica (por si acaso)
+  if (!username || !password) {
+    return false;
   }
-  return false;
+
+  // Guarda el usuario en localStorage
+  localStorage.setItem("user", JSON.stringify({ username }));
+
+  return true;
 };
 
 export const logout = () => {
